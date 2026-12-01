@@ -352,5 +352,53 @@
   "name": "Norma",
   "hex": "#ff9a4d",
   "url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/1/18/Agent_Norma_Hollowell_Icon.png"
+ },
+ "starlight-billy": {
+  "page": "Starlight - Billy Kid",
+  "name": "Starlight Billy",
+  "hex": "#cc3c3c",
+  "url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/5/59/Agent_Starlight_-_Billy_Kid_Icon.png"
+ },
+ "claret": {
+  "page": "Claret Flint",
+  "name": "Claret",
+  "hex": "#843c3c",
+  "url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/b/b3/Agent_Claret_Flint_Icon.png"
+ },
+ "roxy": {
+  "page": "Roxy Ifrita Pryce",
+  "name": "Roxy",
+  "hex": "#3c8484",
+  "url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/d/db/Agent_Roxy_Ifrita_Pryce_Icon.png"
+ },
+ "phoenix": {
+  "page": "Phoenix Reffaella",
+  "name": "Phoenix",
+  "hex": "#fccc84",
+  "url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/c/c9/Agent_Phoenix_Reffaella_Icon.png"
+ },
+ "severian": {
+  "page": "Severian Lowell",
+  "name": "Severian",
+  "hex": "#9c843c",
+  "url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/b/b1/Agent_Severian_Lowell_Icon.png"
+ },
+ "sunbringer": {
+  "page": "Sunbringer",
+  "name": "Sunbringer",
+  "hex": "#243c84",
+  "url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/5/5a/Agent_Sunbringer_Icon.png"
+ },
+ "robin": {
+  "page": "Robin",
+  "name": "Robin",
+  "hex": "#6c84cc",
+  "url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/6/6f/Agent_Robin_Icon.png"
+ },
+ "kafka": {
+  "page": "Kafka",
+  "name": "Kafka",
+  "hex": "#b45484",
+  "url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/e/e4/Agent_Kafka_Icon.png"
  }
 }
