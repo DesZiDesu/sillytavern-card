@@ -400,5 +400,75 @@
   "name": "Kafka",
   "hex": "#b45484",
   "url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/e/e4/Agent_Kafka_Icon.png"
+ },
+ "swordmaster": {
+  "page": "\"Swordmaster\"",
+  "name": "Swordmaster",
+  "hex": "#b48454",
+  "url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/7/72/NPC_%22Swordmaster%22.png",
+  "npc": true
+ },
+ "sunbringer-npc": {
+  "page": "\"Sunbringer\"",
+  "name": "Sunbringer (Void Hunter)",
+  "hex": "#546c9c",
+  "url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/3/3f/NPC_%22Sunbringer%22.png",
+  "npc": true
+ },
+ "arche": {
+  "page": "Arche",
+  "name": "Arche",
+  "hex": "#843c3c",
+  "url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/7/7f/NPC_Arche.png",
+  "npc": true
+ },
+ "vike": {
+  "page": "Beliora Vike",
+  "name": "Vike",
+  "hex": "#9c5454",
+  "url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/5/5f/NPC_Beliora_Vike.png",
+  "npc": true
+ },
+ "joyous": {
+  "page": "\"Joyous\"",
+  "name": "Joyous",
+  "hex": "#242424",
+  "url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/3/3f/NPC_%22Joyous%22.png",
+  "npc": true
+ },
+ "falkenhayn-leader": {
+  "page": "Leader of the Falkenhayn Mercenary Troupe",
+  "name": "Falkenhayn Leader",
+  "hex": "#b45454",
+  "url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/b/b4/NPC_Leader_of_the_Falkenhayn_Mercenary_Troupe.png",
+  "npc": true
+ },
+ "eldreda": {
+  "page": "Eldreda Sunbringer",
+  "name": "Eldreda",
+  "hex": "#546c9c",
+  "url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/3/36/NPC_Eldreda_Sunbringer.png",
+  "npc": true
+ },
+ "lindverne": {
+  "page": "Lindverne Sunbringer",
+  "name": "Lindverne",
+  "hex": "#846c3c",
+  "url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/5/50/NPC_Lindverne_Sunbringer.png",
+  "npc": true
+ },
+ "dracaene": {
+  "page": "Dracaene Sunbringer",
+  "name": "Dracaene",
+  "hex": "#b49c54",
+  "url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/2/2f/NPC_Dracaene_Sunbringer.png",
+  "npc": true
+ },
+ "remielle-2": {
+  "page": "Remielle Dan",
+  "name": "Remielle",
+  "hex": "#e8c890",
+  "variantOf": "remielle",
+  "source": "owner-provided"
  }
 }
